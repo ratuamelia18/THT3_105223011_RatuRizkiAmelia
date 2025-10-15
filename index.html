@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Ratu Amelia">
+    <meta name="description" content="Portofolio Chef Profesional Ratu Amelia yang berisi profil, resep Spaghetti Carbonara, dan kontak.">
+    <meta name="keywords" content="chef, portofolio, resep, spaghetti carbonara, kuliner, profesional">
+    <title>Portofolio Chef Profesional - Ratu </title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Portofolio Chef Profesional</h1>
+        <p>Made By: <strong>Ratu</strong></p>
+
+        <nav>
+            <ul type="none">
+                <li><a href="#profil">Profil</a></li>
+                <li><a href="#resep">Resep Andalanku</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="profil">
+        <h2>Tentang Saya</h2>
+        <img src="chef.jpg" alt="Chef Ratu" width="250">
+        <p>
+            Halo! Saya <strong> Ratu </strong>, seorang chef profesional dengan keahlian di bidang 
+            masakan Italia. Saya memiliki pengalaman lebih dari 3 tahun dalam dunia kuliner 
+            dan telah menciptakan berbagai resep khas dengan cita rasa lezat dan tampilan elegan.
+        </p>
+    </section>
+
+    <section id="resep">
+        <h2>Resep Andalan Saya: Spaghetti Carbonara</h2>
+
+        <article>
+            <img src="spagetti-carbonara.jpeg" alt="Spaghetti Carbonara" width="300">
+            <p>
+                Spaghetti Carbonara adalah hidangan khas Italia yang creamy dan gurih. 
+                Dibuat dari spaghetti, susu, keju, dan potongan sosis — cocok untuk makan malam.
+            </p>
+
+            <h3>Bahan-bahan:</h3>
+            <ul>
+                <li>200 gram spaghetti</li>
+                <li>2 potong sosis ayam</li>
+                <li>50 gram keju parut</li>
+                <li>1 sdm mentega</li>
+                <li>Kaldu ayam secukupnya</li>
+            </ul>
+
+            <h3>Cara Membuat:</h3>
+            <ol>
+                <li>Rebus spaghetti hingga matang, tiriskan.</li>
+                <li>Tumis sosis dengan mentega dan susu hingga wangi.</li>
+                <li>Masukkan keju dan kaldu, aduk hingga creamy.</li>
+                <li>Campurkan spaghetti dan aduk rata, lalu sajikan hangat.</li>
+            </ol>
+
+            <audio controls>
+                <source src="early-morning.mp3" type="audio/mp3">
+            </audio>
+        </article>
+    </section>
+
+    <section>
+        <h3>Beri Rating Resep Ini</h3>
+        <form>
+            <p>Pilih rating Anda (1 = sangat tidak suka, 5 = sangat suka):</p>
+            <label><input type="radio" name="rating" value="1"> 1</label><br>
+            <label><input type="radio" name="rating" value="2"> 2</label><br>
+            <label><input type="radio" name="rating" value="3"> 3</label><br>
+            <label><input type="radio" name="rating" value="4"> 4</label><br>
+            <label><input type="radio" name="rating" value="5"> 5</label><br><br>
+            <button type="submit">Kirim Rating</button>
+        </form>
+    </section>
+
+    <section id="kontak">
+        <h2>Hubungi Saya</h2>
+        <form>
+            <table border="1">
+                <tr>
+                    <td><label for="nama">Nama Lengkap</label></td>
+                    <td><input type="text" id="nama" name="nama" required></td>
+                </tr>
+
+                <tr>
+                    <td><label for="email">Email</label></td>
+                    <td><input type="email" id="email" name="email" required></td>
+                </tr>
+
+                <tr>
+                    <td><label>Jenis Kelamin</label></td>
+                    <td>
+                        <input type="radio" name="jeniskelamin" value="Laki-Laki"> Laki-Laki<br>
+                        <input type="radio" name="jeniskelamin" value="Perempuan"> Perempuan
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="pesan">Pesan</label></td>
+                    <td><textarea id="pesan" name="pesan" rows="4" cols="30"></textarea></td>
+                </tr>
+            </table>
+            <br>
+            <input type="submit" value="Kirim">
+            <input type="reset" value="Reset">
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Chef Ratu. </p>
+    </footer>
+
+</body>
+</html>
